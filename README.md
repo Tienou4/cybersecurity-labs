@@ -1,25 +1,27 @@
-# Cybersecurity Labs
+# Labs de cybersécurité
 
-Mes labs pratiques de cybersécurité (réseau, défense et offensif), réalisés principalement sur la plateforme **Proxmox VE** de l'INSA Centre Val de Loire.
+Les labs réseau, défense et attaque que je réalise surtout sur la plateforme Proxmox VE de l'INSA Centre Val de Loire.
 
-## Labs
+## Les labs
 
-| Lab | Thèmes | Outils |
+| Lab | Ce que j'y travaille | Outils |
 |---|---|---|
-| Routage & NAT | Routeur/pare-feu, NAT, segmentation en sous-réseaux | OPNsense, Proxmox (bridges) |
-| Services réseau | Serveur DHCP dédié, DNS | isc-dhcp-server, bind9 |
-| Analyse de trafic | Capture DHCP, observation de la traduction NAT | Wireshark, tcpdump |
-| Attaques LAN | DHCP spoofing, DNS spoofing (environnement isolé) | Kali Linux |
-| Durcissement | SSH, règles de pare-feu | OpenSSH, iptables/nftables |
-| TryHackMe | Write-ups de rooms | TryHackMe |
+| Routage et NAT | pare-feu entre des segments isolés | OPNsense, Proxmox |
+| Services réseau | serveur DHCP dédié, DNS | isc-dhcp-server, BIND9 |
+| Analyse de trafic | échanges DHCP, traduction d'adresses | Wireshark, tcpdump |
+| Attaques sur réseau local | usurpation DHCP et DNS, puis contre-mesures | Kali Linux |
+| Durcissement | SSH, règles de pare-feu | OpenSSH, iptables, nftables |
+| TryHackMe | rooms d'entraînement | TryHackMe |
 
-## Structure
+> Les comptes rendus de ces labs ne sont pas encore en ligne.
 
-```
-proxmox/      topologies et configuration des labs
-network/      DHCP, DNS, NAT, pare-feu
-offensive/    labs d'attaque en environnement isolé
-tryhackme/    write-ups
-```
+## Déjà en ligne
 
-> ⚠️ Usage pédagogique uniquement, dans des environnements de lab isolés.
+- [Réseau de conteneurs sur Proxmox](https://github.com/Tienou4/insa-cvl-sti/tree/main/reseaux/tp/tp01-proxmox-note) : routage, NAT, DHCP et DNS, avec les configurations, les tests et le rapport.
+- [Client NTP durci en C](https://github.com/Tienou4/insa-cvl-sti/tree/main/programmation-reseaux/td/td01-client-ntp) : il est testé contre un faux serveur.
+
+Toutes les attaques sont faites dans des environnements isolés, à but pédagogique.
+
+---
+
+[Brayanne Ulrich](https://github.com/Tienou4), élève-ingénieur en cybersécurité à l'INSA Centre Val de Loire (filière STI). Je cherche une alternance de 2 ans dès septembre 2027 : [LinkedIn](https://www.linkedin.com/in/ulrich-tienou).
