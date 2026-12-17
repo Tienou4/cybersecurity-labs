@@ -17,7 +17,7 @@ Les labs réseau, défense et attaque que je réalise surtout sur la plateforme 
 
 ## Déjà en ligne
 
-- [Réseau de conteneurs sur Proxmox](https://github.com/Tienou4/insa-cvl-sti/tree/main/reseaux/tp/tp01-proxmox-note) : routage, NAT, DHCP et DNS, avec les configurations, les tests et le rapport.
+- [Réseau de conteneurs sur Proxmox](https://github.com/Tienou4/insa-cvl-sti/tree/main/reseaux/tp/tp01-proxmox-note) : routage, NAT, DHCP et DNS, avec les configurations et les scripts de test (rapport en cours).
 - [Client NTP durci en C](https://github.com/Tienou4/insa-cvl-sti/tree/main/programmation-reseaux/td/td01-client-ntp) : il est testé contre un faux serveur.
 
 Toutes les attaques sont faites dans des environnements isolés, à but pédagogique.
